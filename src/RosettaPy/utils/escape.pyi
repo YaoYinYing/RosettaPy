@@ -5,6 +5,7 @@
 # pylint: disable=missing-class-docstring
 from typing import Any, Dict, List, Optional, Union
 
+
 class Colors:
     BLACK: str
     RED: str
@@ -96,7 +97,10 @@ class Colors:
     @staticmethod
     def _create_class_methods() -> None: ...
 
+
 def render(text: Union[str, Any], styles: Union[str, List[str]]) -> str: ...
+
+
 def print_diff(
     title: str, labels: Dict[str, Any], label_colors: Optional[List[str]] = None, title_color: Optional[str] = None
 ): ...
